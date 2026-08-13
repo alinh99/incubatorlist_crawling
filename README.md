@@ -32,7 +32,7 @@ project/
 │   ├── feed_crawler.py
 │   └── detail_crawler.py
 │
-├── downloader/
+├── exporter/
 │   ├── export.py
 │   └── temp_storage.py
 │
