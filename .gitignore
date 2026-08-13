@@ -1,0 +1,8 @@
+checkpoints/
+__pycache__/
+raw
+logs
+*.csv
+*.parquet
+*.json
+*.log
